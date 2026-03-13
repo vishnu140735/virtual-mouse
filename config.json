@@ -1,0 +1,44 @@
+{
+  "video": {
+    "frame_width": 640,
+    "frame_height": 480,
+    "camera_id": 0,
+    "flip_frame": true
+  },
+  "ui": {
+    "control_margin": 150,
+    "display_status": true,
+    "window_name": "Virtual Mouse System"
+  },
+  "cursor": {
+    "smoothing_alpha": 0.75
+  },
+  "gestures": {
+    "stabilizer_window": 4,
+    "drag_threshold_multiplier": 0.6,
+    "left_click_threshold_multiplier": 1.0,
+    "hand_size_multiplier": 0.25
+  },
+  "input_throttling": {
+    "left_click_throttle_seconds": 0.2,
+    "right_click_throttle_seconds": 0.5,
+    "screenshot_throttle_seconds": 2.0,
+    "scroll_amount": 50,
+    "double_click_interval_seconds": 0.3
+  },
+  "calibration": {
+    "threshold_multiplier": 0.20,
+    "enabled": true,
+    "auto_calibrate_on_startup": true
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "virtual_mouse.log",
+    "log_to_console": true,
+    "verbose": false
+  },
+  "performance": {
+    "target_fps": 30,
+    "show_fps": true
+  }
+}
